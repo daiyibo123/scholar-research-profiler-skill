@@ -1,0 +1,6 @@
+interface:
+  display_name: "学者研究画像 / Scholar Research Profiler Skill"
+  short_description: "封装学者研究画像：论文清单、研究路径、学习路线、合作网络和未来方向预测。"
+  default_prompt: "使用 $scholar-research-profiler-skill 生成中文学者研究画像，包括论文清单、研究路径、代表作学习路线和未来研究方向预测。"
+policy:
+  allow_implicit_invocation: true
